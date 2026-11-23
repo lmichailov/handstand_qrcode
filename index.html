@@ -434,6 +434,10 @@ body { display:block; padding:28px 16px; }
 #panel-coaching .coaching-visual { margin:18px auto 0; }
 #panel-rezensionen, #panel-kontakt { max-width:740px; margin:0 auto; }
 #panel-rezensionen .btn-feedback { max-width:520px; }
+.press-links { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:12px; margin:0 0 24px; }
+.press-links a { display:grid; grid-template-rows:128px auto; gap:10px; padding:10px; border:1px solid #c8d9ce; border-radius:12px; background:#fff; color:#234d31; font-weight:600; }
+.press-links img { display:block; width:100%; height:100%; object-fit:contain; border-radius:6px; }
+.press-links a:focus-visible { outline:2px solid #234d31; outline-offset:3px; }
 #panel-kontakt .contact-actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
 #panel-kontakt h2 { color:#234d31; font-size:20px; margin-top:22px; }
 #panel-kontakt .other-service { padding-top:15px; }
@@ -593,7 +597,22 @@ Individuelles Handstandtraining ohne Leistungsdruck
 <a class="btn btn-insta" data-mobile-dm="https://ig.me/m/lilia.milo" href="https://www.instagram.com/lilia.milo/" id="btn-coaching-instagram" rel="noopener noreferrer" target="_blank">📸 Per Instagram-Nachricht anfragen</a><p class="small-note">E-Mail und WhatsApp öffnen eine vorbereitete Nachricht, die du selbst abschickst. Mobiles Training nach Absprache, gegebenenfalls mit Anfahrtskosten.</p>
 <a class="btn btn-flyer" href="tel:+4915561566419" id="btn-coaching-call">📞 Lieber anrufen · 01556 1566419</a><div class="phone-copy-row"><span class="phone-number">01556 1566419</span><button aria-label="Telefonnummer in die Zwischenablage kopieren" class="phone-copy-button" data-copy-phone="01556 1566419" type="button">📋 Nummer kopieren</button></div>
 <p class="small-note">Bei E-Mail und WhatsApp öffnet sich die jeweilige App mit einer vorbereiteten Nachricht. Bitte selbst auf „Senden“ tippen. Instagram öffnet mein Profil; dort kannst du mir eine Direktnachricht schreiben. Mobiles Training nach Absprache, gegebenenfalls mit Anfahrtskosten.</p>
-</section><div class="coaching-visual"><video autoplay="" class="video-container" loop="" muted="" playsinline="" src="video_barren.mp4"></video></div></aside><section aria-labelledby="tab-rezensionen" class="tab-panel" id="panel-rezensionen" role="tabpanel" tabindex="0"><div class="slogan">Deine Erfahrungen zählen</div><h1>Google-Rezensionen</h1><p>Du warst bei meinem Handstandkurs oder Personal Coaching dabei? Ich freue mich über eine ehrliche öffentliche Google-Bewertung. So können auch andere mein Handstandtraining in Dortmund entdecken.</p><a class="btn btn-feedback" href="https://g.page/r/Cf62R8plx75QEBI/review" id="btn-google-review" rel="noopener noreferrer" target="_blank">⭐ Öffentliche Google-Rezension schreiben
+</section><div class="coaching-visual"><video autoplay="" class="video-container" loop="" muted="" playsinline="" src="video_barren.mp4"></video></div></aside><section aria-labelledby="tab-rezensionen" class="tab-panel" id="panel-rezensionen" role="tabpanel" tabindex="0"><h1>Stimmen zum Handstandkurs</h1>
+  <h2>Die Medien haben mittrainiert</h2>
+  <p>WAZ WochenDOsis und Radio 91.2 haben meinen Handstandkurs in Dortmund ausprobiert.</p>
+  <div class="press-links">
+    <a href="https://www.instagram.com/p/DgAYonmz2JN/" rel="noopener noreferrer" target="_blank">
+      <img src="waz-wochendosis.jpeg" alt="" width="1200" height="675">
+      <span>WAZ WochenDOsis auf Instagram ansehen</span>
+    </a>
+    <a href="https://www.instagram.com/stories/highlights/17941261899124777/" rel="noopener noreferrer" target="_blank">
+      <img src="radio-912-logo.png" alt="" width="450" height="337">
+      <span>Radio 91.2 auf Instagram ansehen</span>
+    </a>
+  </div>
+  <p>Mehr Fotos und Trainingsclips findest du auf <a href="https://www.instagram.com/lilia.milo/" rel="noopener noreferrer" target="_blank">Instagram bei @lilia.milo</a>.</p>
+  <h2>Google-Rezensionen</h2>
+  <p>Du warst bei meinem Handstandkurs oder Personal Coaching dabei? Ich freue mich über eine ehrliche öffentliche Google-Bewertung. So können auch andere mein Handstandtraining in Dortmund entdecken.</p><a class="btn btn-feedback" href="https://g.page/r/Cf62R8plx75QEBI/review" id="btn-google-review" rel="noopener noreferrer" target="_blank">⭐ Öffentliche Google-Rezension schreiben
              <span>Deine Bewertung erscheint auf meinem Google-Unternehmensprofil</span>
 </a><p class="feedback-note">Deine Bewertung ist freiwillig und wird, sofern Google sie freigibt, öffentlich auf meinem Google-Unternehmensprofil angezeigt.</p><a class="btn btn-flyer" href="https://share.google/iEvBsJ3BdTYYFrSab" id="btn-google-profil" rel="noopener noreferrer" target="_blank">⭐ Vorhandene Bewertungen bei Google ansehen</a></section><section aria-labelledby="tab-kontakt" class="tab-panel" id="panel-kontakt" role="tabpanel" tabindex="0"><div class="slogan">Schreib mir einfach</div><h1>Kontakt</h1><p>Du hast Fragen zu einem Handstandkurs, möchtest Personal Coaching vereinbaren oder einen mobilen Termin in Dortmund anfragen? Ich freue mich, von dir zu hören.</p><div class="contact-actions"><a class="btn btn-secondary" href="tel:+4915561566419" id="btn-contact-call">📞 01556 1566419 anrufen</a><div class="phone-copy-row"><span class="phone-number">01556 1566419</span><button aria-label="Telefonnummer in die Zwischenablage kopieren" class="phone-copy-button" data-copy-phone="01556 1566419" type="button">📋 Nummer kopieren</button></div><a class="btn btn-whatsapp" href="https://wa.me/4915561566419?text=Hallo%20Lilia%2C%20ich%20habe%20eine%20Frage%20zum%20Handstandtraining." id="btn-contact-whatsapp" rel="noopener noreferrer" target="_blank">💬 Per WhatsApp schreiben</a><a class="btn btn-flyer" href="mailto:lilia.handstand@outlook.de?subject=Anfrage%20Handstandtraining" id="btn-contact-email">✉️ lilia.handstand@outlook.de</a></div><h2>Instagram</h2><p>Weitere Einblicke in meine Kurse und mein Training:</p><a class="btn btn-insta" href="https://instagram.com/lilia.milo" id="btn-insta-neu" target="_blank">📸 @lilia.milo auf Instagram</a><div class="other-service"><h2>Auch IT-Support in Dortmund</h2><p>Neben meinen Handstandangeboten unterstütze ich bei PC, Outlook und anderen Technikfragen.</p><a href="https://lmichailov.github.io/it-support/" id="btn-it-support" rel="noopener noreferrer" target="_blank">Mehr über meinen IT-Support erfahren ↗</a></div></section>
 <section aria-labelledby="tab-online" class="tab-panel" id="panel-online" role="tabpanel" tabindex="0">
