@@ -12,3 +12,5 @@ __pycache__/
 
 # Editor-Configs & Lock-Dateien falls gewünscht (optional)
 .DS_Store
+
+/DELETE/
