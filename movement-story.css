@@ -37,3 +37,9 @@
   .movement-story figure img { max-height:460px; }
   .participant-gallery:not(:empty) { grid-template-columns:minmax(0,1fr); }
 }
+
+.movement-clips { margin-top: clamp(36px, 7vw, 88px); }
+.movement-clip-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,3vw,34px); }
+.movement-clip-grid video { aspect-ratio:9/16; max-height:430px; }
+.movement-clip-grid figcaption { margin-top:8px; }
+@media (max-width:640px) { .movement-clip-grid { grid-template-columns:1fr; } .movement-clip-grid video { max-height:400px; } }
