@@ -16,6 +16,9 @@ body{background:#f8f5ed;color:#173c32}.hero{background:#202625;color:white}.hero
 /* Beginner-friendly course invitation and method details */
 .story-invitation{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,6vw,80px);align-items:center;background:#f0f5e8}.story-invitation .btn{margin-top:16px}.invitation-note{border-left:0;padding:16px 0}.invitation-note strong{font-size:clamp(1.3rem,2.1vw,1.9rem);line-height:1.15;display:block}.method-question{margin:24px 0 12px}.method-explain p+p{margin-top:12px}.poster-note{margin-top:12px}.method-content>.story-joy{margin-top:40px;padding:clamp(24px,4vw,48px)}.method-content>.story-joy h2{margin-bottom:15px}.method-content>.story-joy .textlink{display:inline-block;margin-top:12px}.course-learning{max-width:70ch;margin:28px 0}.course-learning h3{margin-bottom:12px}.weekly-steps{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.weekly-steps h3{font-size:clamp(1.15rem,1.8vw,1.55rem)}.weekly-steps .step{border-top-color:var(--leaf)}.weekly-steps .step:nth-child(4){border-top-color:var(--sun)}.weekly-steps .step:nth-child(5){border-top-color:var(--sky)}.freedom-accent{overflow:visible}.flying-gull{animation:gull-flight 7s ease-in-out infinite;transform-origin:center}@keyframes gull-flight{0%,100%{transform:translate(0,0)}50%{transform:translate(24px,-12px)}}@media(max-width:900px){.weekly-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:780px){.story-invitation{grid-template-columns:1fr}.invitation-note{padding-left:0}.method-content>.story-joy{margin-top:24px}}@media(max-width:460px){.weekly-steps{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.flying-gull{animation:none}}
 .invitation-photo{border:0;padding:0;min-width:0}.invitation-photo img{display:block;width:auto;height:auto;max-width:100%;max-height:460px;margin-inline:auto;border-radius:4px}.invitation-photo .textlink{display:inline-block;margin-top:12px;font-size:.88rem}.story-invitation h2{margin-bottom:20px}.story-invitation p+p{margin-top:12px}@media(max-width:760px){.invitation-photo{padding:0}.invitation-photo img{max-height:380px}}
+
+/* Direktbuchung der einzelnen Handstand-Einheiten */
+#kurse .drop-in-booking{margin-top:30px;padding-top:24px;border-top:1px solid #173c3230}#kurse .drop-in-booking h3{font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.2}#kurse .drop-in-booking p{margin:8px 0 16px}#kurse .drop-in-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#kurse .drop-in-link{min-width:0;gap:12px;padding:13px 15px;justify-content:space-between;font-size:.95rem;background:#fff}#kurse .drop-in-link:hover{background:#e5efdc}#kurse .drop-in-link span:last-child{white-space:nowrap;font-size:.85em} @media(max-width:600px){#kurse .drop-in-grid{grid-template-columns:1fr}}
 </style><noscript><style>main>.page-content[hidden],.color-scene[hidden]{display:none!important}
 .nav-tabs a.home-tab{display:inline-flex;align-items:center;justify-content:center;align-self:stretch;min-width:52px;padding:10px 12px}.home-tab svg{display:block;flex-shrink:0}.nav-tabs a.home-tab:hover{background:#fff8ce}</style></noscript><style id="original-brand-restore">.nav .navinner{background:#f8f5ed;max-width:none;min-height:0;padding:26px clamp(22px,5vw,76px);gap:20px}.nav .original-brand{display:flex;align-items:center;gap:12px;color:#10352e;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:400;letter-spacing:.08em;line-height:1.55}.nav .original-brand strong{display:block;font-size:23px;font-weight:700;letter-spacing:.03em}.nav .original-brand .brand-mark{background:none;width:42px;height:48px;color:#ffd500;display:grid;place-items:center;flex:none}.nav .original-brand svg{width:42px;height:48px;display:block}@media(max-width:850px){.nav .navinner{padding:18px 22px}}@media(max-width:700px){.nav .original-brand strong{font-size:20px}}</style><style id="hero-refresh">
 /* Light, neutral page; the four brand colors are reserved for the color tabs. */
@@ -130,7 +133,57 @@ body{font-family:Arial,Helvetica,sans-serif;background:var(--paper)}
 .precision-hand blockquote footer{display:block;background:transparent;color:inherit;margin:5px 0 0;padding:0;font-size:.8rem;font-weight:500}
 @media(max-width:740px){.precision-example-heading{grid-template-columns:1fr}}
 </style>
-</head><body><header class="nav"><div class="navinner"><a aria-label="Lilia Michailov Movement – Startseite" class="brandlock original-brand" href="#start"><span aria-hidden="true" class="brand-mark"><svg fill="none" viewBox="0 0 42 48" xmlns="http://www.w3.org/2000/svg"><path d="M4 44H38" stroke="#173C32" stroke-linecap="round" stroke-width="2.5"></path><path d="M14 40L16 25L21 18L26 25L28 40M21 18L16 4M21 18L26 4" stroke="#FFD500" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path><circle cx="21" cy="30" fill="#C6F54B" r="3"></circle></svg></span><span>LILIA MICHAILOV <strong>MOVEMENT</strong></span></a><span class="location">DORTMUND · HANDSTAND</span></div><nav aria-label="Hauptnavigation" class="nav-tabs" role="tablist"><a aria-controls="start" aria-label="Startseite" aria-selected="true" class="home-tab" href="#start" id="tab-start" role="tab" tabindex="0" title="Startseite">Start</a><a aria-controls="kurse" aria-selected="false" class="primary" href="#kurse" id="tab-kurse" role="tab" tabindex="-1">Handstandkurse</a><a aria-controls="coaching" aria-selected="false" class="primary" href="#coaching" id="tab-coaching" role="tab" tabindex="-1">Personal Coaching</a><a aria-controls="methode" aria-selected="false" class="" href="#methode" id="tab-methode" role="tab" tabindex="-1">Meine Methode</a><a aria-controls="ueber-mich" aria-selected="false" class="" href="#ueber-mich" id="tab-ueber-mich" role="tab" tabindex="-1">Über mich</a><a aria-controls="stimmen" aria-selected="false" class="" href="#stimmen" id="tab-stimmen" role="tab" tabindex="-1">Stimmen &amp; Presse</a><a aria-controls="kontakt" aria-selected="false" class="" href="#kontakt" id="tab-kontakt" role="tab" tabindex="-1">Kontakt</a></nav><div class="mobile-nav"><a href="#kurse">Handstandkurse</a><a href="#coaching">Personal Coaching</a><select aria-label="Weitere Seiten" id="mobile-page"><option value="start">Start</option><option value="kurse">Handstandkurse</option><option value="coaching">Personal Coaching</option><option value="methode">Meine Methode</option><option value="ueber-mich">Über mich</option><option value="stimmen">Stimmen &amp; Presse</option><option value="kontakt">Kontakt</option><option value="impressum">Impressum</option><option value="online">Online-Coaching</option></select></div></header><main><section aria-labelledby="tab-start" class="page-content" id="start" role="tabpanel"><div class="hero"><div class="wrap hero-grid"><div class="hero-copy"><span class="eyebrow">HANDSTAND · BEWEGUNG · DORTMUND</span><h1>Beherrsche<br/>Deinen Körper.</h1><p class="hero-slogan">Verstehe die Bewegung.<br/>Spüre Deine Kraft.</p><p class="hero-intro">Entdecke, was Dein Körper kann.<br/>Handstand lernen. In Deinem Tempo.<br/><span class="hero-subline">Für Anfänger und Fortgeschrittene · Keine Vorkenntnisse nötig.</span></p><div class="actions"><a class="btn" href="#coaching">Personal Coaching anfragen ↗</a><a class="btn outline" href="#kurse">Aktuelle Handstandkurse ↗</a></div></div><div class="hero-media"><video aria-label="Handstand am Barren unter blauem Himmel" id="hero-video" loop="" muted="" playsinline="" poster="barren-poster.jpg" preload="none" data-src="video_barren_kraeftiger_blauer_himmel.mp4"></video><button aria-label="Video pausieren" class="hero-toggle" id="hero-toggle" title="Video pausieren" type="button">Ⅱ</button></div></div></div>
+<style>
+/* Handstandkurs: Buchung, Termine und bewegter Kurseinblick */
+#kurse #future-course{padding:0;background:transparent;border-radius:0;margin-top:30px}
+#kurse .course-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(22px,4vw,48px);background:#173c32;color:#fff;border-radius:14px;padding:clamp(22px,4vw,46px);align-items:center}
+#kurse .course-hero-copy{min-width:0}
+#kurse .course-kicker{display:block;color:#b5df8b;font-size:.85rem;font-weight:750;margin-bottom:16px}
+#kurse .course-hero h3{font-size:clamp(2.8rem,5.5vw,5.7rem);line-height:.98;letter-spacing:-.065em;color:#ffd500;margin:0}
+#kurse .course-tagline{font-size:clamp(1.45rem,2.4vw,2.3rem);line-height:1.13;font-weight:750;letter-spacing:-.04em;margin:16px 0}
+#kurse .course-intro{font-size:1rem;color:#eff4ed;margin:16px 0}
+#kurse .course-facts{display:grid;gap:12px;margin:22px 0}
+#kurse .course-facts>div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;border-top:1px solid #ffffff35;padding-top:12px}
+#kurse .course-facts dt{color:#b5df8b;font-size:.85rem;font-weight:750}
+#kurse .course-facts dd{margin:0;font-weight:700;line-height:1.35}
+#kurse .course-facts dd span{display:block;font-weight:400;font-size:.86rem;color:#e3ede4;margin-top:3px}
+#kurse .course-price{display:flex;flex-direction:column;gap:14px;background:#fff;color:#173c32;padding:18px;border-radius:9px;margin-top:22px}
+#kurse .course-price>div{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+#kurse .course-price-label{flex-basis:100%;font-size:.84rem;font-weight:750}
+#kurse .course-price strong{font-size:2rem;line-height:1.1;letter-spacing:-.04em}
+#kurse .course-price span:last-child{font-size:.84rem}
+#kurse .course-full-btn{justify-content:center;text-align:center;width:100%;font-size:1rem}
+#kurse .course-drop-in-jump{display:inline-block;font-size:.9rem;font-weight:700;color:#fff;margin-top:15px;text-underline-offset:4px}
+#kurse .course-video-frame{margin:0;position:relative;background:#202625;border-radius:10px;overflow:hidden;min-width:0;aspect-ratio:9/14;max-height:660px;width:100%;align-self:center}
+#kurse .course-video-frame video{width:100%;height:100%;object-fit:contain;display:block}
+#kurse .course-video-toggle{position:absolute;bottom:12px;right:12px;width:44px;height:44px;display:grid;place-items:center;font-size:16px;color:#fff;background:#102e26d9;border:1px solid #ffffffa0;border-radius:50%}
+#kurse .drop-in-booking{margin-top:24px;padding:clamp(20px,3vw,34px);background:#f3f6ed;border:1px solid #dfe6d9;border-radius:12px}
+#kurse .drop-in-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+#kurse .drop-in-heading h3{font-size:clamp(1.6rem,3vw,2.45rem);margin:0;letter-spacing:-.045em}
+#kurse .drop-in-heading p{margin:7px 0 0;font-size:.96rem}
+#kurse .drop-in-price{flex-shrink:0;text-align:right;line-height:1.2}
+#kurse .drop-in-price strong{font-size:2rem;letter-spacing:-.05em;display:block}
+#kurse .drop-in-price span{font-size:.8rem}
+#kurse .drop-in-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#kurse .drop-in-link{display:flex;align-items:center;text-decoration:none;gap:12px;padding:12px 10px;background:#fff;border:1px solid #d4dfce;border-radius:9px;min-width:0;white-space:normal;color:#173c32}
+#kurse .drop-in-link:hover{border-color:#173c32;background:#fffbdc}
+#kurse .drop-in-date{display:flex;flex-direction:column;justify-content:center;text-align:center;background:#e6f0dc;border-radius:6px;min-width:50px;padding:9px 5px;line-height:1.08;flex-shrink:0}
+#kurse .drop-in-date strong{font-size:1.55rem;font-weight:800;letter-spacing:-.06em}
+#kurse .drop-in-date span{font-size:.78rem;font-weight:750}
+#kurse .drop-in-info{display:flex;flex-direction:column;min-width:0;gap:1px;line-height:1.3}
+#kurse .drop-in-info strong{font-size:.85rem}
+#kurse .drop-in-info small{font-size:.76rem;white-space:nowrap}
+#kurse .drop-in-action{font-size:.8rem;font-weight:800;text-decoration:underline;text-underline-offset:3px;margin-top:5px}
+#kurse .course-story{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,5vw,56px);align-items:start;padding:clamp(28px,5vw,50px) 0}
+#kurse .course-story h3{font-size:clamp(1.9rem,3.8vw,3rem)}
+#kurse .course-story h4{font-size:1.2rem;margin:20px 0 6px}
+#kurse .course-story p{margin:12px 0}
+#kurse .course-flyer{margin:0;min-width:0}
+#kurse .course-flyer img{width:100%;height:auto;max-height:620px;object-fit:contain;border-radius:9px}
+@media(max-width:1050px){#kurse .drop-in-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:730px){#kurse .course-hero,#kurse .course-story{grid-template-columns:1fr}#kurse .course-video-frame{max-height:470px;aspect-ratio:9/14;max-width:320px;justify-self:center}#kurse .course-hero h3{font-size:clamp(2.8rem,10vw,4.6rem)}#kurse .course-story{padding-bottom:20px}}
+@media(max-width:520px){#kurse .drop-in-grid{grid-template-columns:1fr}#kurse .drop-in-heading{align-items:flex-start}#kurse .drop-in-heading h3{font-size:1.6rem}#kurse .drop-in-price strong{font-size:1.55rem}#kurse .drop-in-link{padding:12px 14px}#kurse .drop-in-info{flex:1}}
+</style></head><body><header class="nav"><div class="navinner"><a aria-label="Lilia Michailov Movement – Startseite" class="brandlock original-brand" href="#start"><span aria-hidden="true" class="brand-mark"><svg fill="none" viewBox="0 0 42 48" xmlns="http://www.w3.org/2000/svg"><path d="M4 44H38" stroke="#173C32" stroke-linecap="round" stroke-width="2.5"></path><path d="M14 40L16 25L21 18L26 25L28 40M21 18L16 4M21 18L26 4" stroke="#FFD500" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path><circle cx="21" cy="30" fill="#C6F54B" r="3"></circle></svg></span><span>LILIA MICHAILOV <strong>MOVEMENT</strong></span></a><span class="location">DORTMUND · HANDSTAND</span></div><nav aria-label="Hauptnavigation" class="nav-tabs" role="tablist"><a aria-controls="start" aria-label="Startseite" aria-selected="true" class="home-tab" href="#start" id="tab-start" role="tab" tabindex="0" title="Startseite">Start</a><a aria-controls="kurse" aria-selected="false" class="primary" href="#kurse" id="tab-kurse" role="tab" tabindex="-1">Handstandkurse</a><a aria-controls="coaching" aria-selected="false" class="primary" href="#coaching" id="tab-coaching" role="tab" tabindex="-1">Personal Coaching</a><a aria-controls="methode" aria-selected="false" class="" href="#methode" id="tab-methode" role="tab" tabindex="-1">Meine Methode</a><a aria-controls="ueber-mich" aria-selected="false" class="" href="#ueber-mich" id="tab-ueber-mich" role="tab" tabindex="-1">Über mich</a><a aria-controls="stimmen" aria-selected="false" class="" href="#stimmen" id="tab-stimmen" role="tab" tabindex="-1">Stimmen &amp; Presse</a><a aria-controls="kontakt" aria-selected="false" class="" href="#kontakt" id="tab-kontakt" role="tab" tabindex="-1">Kontakt</a></nav><div class="mobile-nav"><a href="#kurse">Handstandkurse</a><a href="#coaching">Personal Coaching</a><select aria-label="Weitere Seiten" id="mobile-page"><option value="start">Start</option><option value="kurse">Handstandkurse</option><option value="coaching">Personal Coaching</option><option value="methode">Meine Methode</option><option value="ueber-mich">Über mich</option><option value="stimmen">Stimmen &amp; Presse</option><option value="kontakt">Kontakt</option><option value="impressum">Impressum</option><option value="online">Online-Coaching</option></select></div></header><main><section aria-labelledby="tab-start" class="page-content" id="start" role="tabpanel"><div class="hero"><div class="wrap hero-grid"><div class="hero-copy"><span class="eyebrow">HANDSTAND · BEWEGUNG · DORTMUND</span><h1>Beherrsche<br/>Deinen Körper.</h1><p class="hero-slogan">Verstehe die Bewegung.<br/>Spüre Deine Kraft.</p><p class="hero-intro">Entdecke, was Dein Körper kann.<br/>Handstand lernen. In Deinem Tempo.<br/><span class="hero-subline">Für Anfänger und Fortgeschrittene · Keine Vorkenntnisse nötig.</span></p><div class="actions"><a class="btn" href="#coaching">Personal Coaching anfragen ↗</a><a class="btn outline" href="#kurse">Aktuelle Handstandkurse ↗</a></div></div><div class="hero-media"><video aria-label="Handstand am Barren unter blauem Himmel" id="hero-video" loop="" muted="" playsinline="" poster="barren-poster.jpg" preload="none" data-src="video_barren_kraeftiger_blauer_himmel.mp4"></video><button aria-label="Video pausieren" class="hero-toggle" id="hero-toggle" title="Video pausieren" type="button">Ⅱ</button></div></div></div>
 <div class="movement-story">
 <section class="movement-chapter movement-reverse" aria-labelledby="story-confidence">
   <div class="wrap movement-grid">
@@ -192,29 +245,46 @@ body{font-family:Arial,Helvetica,sans-serif;background:var(--paper)}
 <p>Wenn Du den Druck in Deiner Handfläche spürst und gezielt veränderst, kannst Du Deine Balance bewusster steuern.</p><blockquote>„Besonders die Erklärung zur richtigen Handstandlinie war für mich so ein Aha-Moment. Da hat es endlich Klick gemacht! 😄“<footer><a class="textlink" href="https://www.google.com/maps/contrib/109617929082940220529/reviews?hl=de" rel="noopener noreferrer" target="_blank">Mia Sh · Google-Rezension ↗</a></footer></blockquote>
 <a class="btn" href="#kurse">Erlebe es selbst – zu meinen Handstandkursen</a></div>
 <figure class="precision-media"><img alt="Kontaktflächen der Hand" src="hand-technik-retuschiert.png" style="object-fit:contain;max-height:380px"/></figure></section><div class="method-practice"><h2>Spüre Deine Kraft.</h2><p class="lead"><strong>Verstehen. Ausprobieren. Spüren.</strong><br/>Ich erkläre die Technik. Du probierst sie aus und entwickelst Dein Körpergefühl.</p><div class="method-videos"><article class="method-video technique"><video aria-label="Deine Körperlinie" controls="" muted="" playsinline="" poster="training-linie.jpg" preload="none" src="training-linie.mp4"></video><h3>Deine Körperlinie</h3></article><article class="method-video progress"><video aria-label="Dein Fortschritt" controls="" muted="" playsinline="" poster="training-natur.jpg" preload="none" src="training-natur.mp4"></video><h3>Dein Fortschritt</h3></article><article class="method-video joy"><video aria-label="Freude an Bewegung" controls="" muted="" playsinline="" poster="hype.jpg" preload="none" src="handstand-hype.mp4"></video><h3>Freude an Bewegung</h3></article><article class="method-video liberty"><video aria-label="Bewegung am Meer" controls="" muted="" playsinline="" poster="meer.jpg" preload="none" src="meer.mp4"></video><h3>Ein Moment nur für dich</h3></article></div><div class="actions"><a class="btn" href="#kurse">Handstandkurse ↗</a><a class="btn outline" href="#coaching">Personal Coaching ↗</a></div></div><section class="story-joy"><span class="eyebrow">MEINE HALTUNG</span><h2>Bewegung darf Spaß machen.<br/>Lernen auch.</h2><p>Du darfst ausprobieren, Fehler machen und dich über jeden kleinen Fortschritt freuen. Wir lernen gemeinsam – ohne Leistungsdruck.</p><a class="textlink" href="#kurse">Gemeinsam trainieren ↗</a></section></div></section><section aria-labelledby="tab-kurse" class="section-light page-content" hidden="" id="kurse" role="tabpanel"><div class="wrap"><h2>Dein Handstand beginnt hier.</h2><p class="lead">Wir starten dort, wo Du gerade stehst. Ohne Vorkenntnisse, in Deinem Tempo.</p><div class="booking course-planning" id="future-course">
-<h3>2027 steht Kopf 🤸</h3>
-<p class="lead"><strong>Dein Jahr. Dein Ziel. Dein Handstand. ✨</strong></p>
-<p>Du möchtest frei auf deinen Händen stehen, deinen Körper besser kennenlernen und ihn bewusst beherrschen? Dann lass uns gemeinsam daran arbeiten. 😊</p>
-<p><strong>Vom Glück zur Kontrolle – und wie machen wir das?</strong></p>
-<p>In jeder Einheit lernst du einen technischen Baustein des Handstands. Mit Übungen von leicht bis anspruchsvoll lernst du, deine Muskeln gezielt anzusteuern, deine Balance zu kontrollieren und Bewegungen präziser auszuführen.</p>
-<p><strong>Was brauchst du dafür? 🌱</strong></p>
-<p>Keinerlei Vorkenntnisse. Du musst keinen freien Handstand können. Wir starten genau da, wo du gerade stehst, nutzen die Wand als Unterstützung und trainieren in Kleingruppen mit individuell angepassten Übungen.</p>
-<p>Du kannst jederzeit einsteigen, den gesamten Kurs buchen oder einzelne Einheiten ausprobieren.</p>
-<p>Mein letzter 5-Wochen-Kurs war ein voller Erfolg. Die Fortschritte und Rezensionen meiner Teilnehmer sprechen für sich. 💛</p>
-<p>📍 <strong>Pure Yoga Dortmund</strong><br/>Saarlandstraße 45, 44139 Dortmund (Innenstadt-Ost)<br/>🤸 8 Einheiten à 90 Minuten<br/>🕒 Montags, 19:30–21:00 Uhr</p>
-<p>📅 <strong>Termine 2027:</strong> 18.01., 25.01., 01.02., 15.02., 22.02., 01.03., 08.03., 15.03.<br/>Trainingspause am Rosenmontag.</p>
-<p>💰 <strong>Preise:</strong><br/>Frühbucher-Komplettkurs: 185 € (bis 31.12.2026)<br/>Regulärer Komplettkurs: 215 €<br/>Drop-in: 35 €</p>
-<div class="split" style="margin:28px 0;align-items:start">
-<figure style="margin:0;min-width:0"><a data-course-booking href="https://www.eversports.de/org/activity/a47509c9-fa03-4e8b-80e6-4c64cd1b9712" target="_blank" rel="noopener noreferrer"><img src="handstandkurs-2027-flyer.jpg" alt="Handstand lernen: 8-Wochen-Kurs bei Pure Yoga Dortmund, ab 18. Januar 2027" loading="lazy" decoding="async" style="width:100%;height:auto;object-fit:contain;border-radius:4px"/></a></figure>
-<figure style="margin:0;min-width:0"><video controls playsinline preload="none" aria-label="Video zum Handstandkurs 2027" style="width:100%;height:auto;max-height:680px;object-fit:contain;background:#202625;border-radius:4px"><source src="handstandkurs-2027-video.mp4" type="video/mp4"/></video></figure>
+<div class="course-hero">
+  <div class="course-hero-copy">
+    <span class="course-kicker">18. Januar – 15. März 2027 · Alle Level</span>
+    <h3>2027 steht Kopf.</h3>
+    <p class="course-tagline">Dein Jahr. Dein Ziel.<br/>Dein Handstand.</p>
+    <p class="course-intro">Lerne, frei auf deinen Händen zu stehen – mit Technik, Körperspannung und Balance. Wir starten genau da, wo du gerade stehst. Keine Vorkenntnisse nötig.</p>
+    <dl class="course-facts">
+      <div><dt>Wo?</dt><dd>Pure Yoga Dortmund<span>Saarlandstraße 45, 44139 Dortmund</span><div class="course-location-actions" style="display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:.84rem"><a href="https://www.google.com/maps/search/?api=1&amp;query=Pure%20Yoga%20Dortmund%2C%20Saarlandstra%C3%9Fe%2045%2C%2044139%20Dortmund" target="_blank" rel="noopener noreferrer" style="color:#b5df8b;text-underline-offset:3px" aria-label="Pure Yoga Dortmund in Google Maps ansehen">Google Maps ↗</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Pure%20Yoga%20Dortmund%2C%20Saarlandstra%C3%9Fe%2045%2C%2044139%20Dortmund" target="_blank" rel="noopener noreferrer" style="color:#b5df8b;text-underline-offset:3px" aria-label="Route zu Pure Yoga Dortmund mit Google Maps planen">Route planen ↗</a></div></dd></div>
+      <div><dt>Wann?</dt><dd>Montags, 19:30–21:00 Uhr<span>8 Einheiten à 90 Minuten · Pause am Rosenmontag</span></dd></div>
+    </dl>
+    <div class="course-price">
+      <div><span class="course-price-label" id="course-price-label">Frühbucher-Komplettkurs</span><strong id="course-price-value">185 €</strong><span id="course-price-note">bis 31.12.2026 · danach 215 €</span></div>
+      <a class="btn course-full-btn" data-course-booking href="https://www.eversports.de/org/activity/a47509c9-fa03-4e8b-80e6-4c64cd1b9712" target="_blank" rel="noopener noreferrer">Komplettkurs buchen ↗</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:0 16px"><a class="course-drop-in-jump" href="#drop-in-title">Einzeltermin buchen · 35 € ↓</a>
+    <a class="course-drop-in-jump" href="#kursflyer">Werbeflyer ansehen ↓</a></div>
+  </div>
+  <figure class="course-video-frame">
+    <video id="course-video" autoplay muted loop playsinline preload="metadata" data-src="handstandkurs-2027-video.mp4" aria-label="Video zum Handstandkurs 2027"></video>
+    <button id="course-video-toggle" class="course-video-toggle" type="button" aria-controls="course-video" aria-label="Kursvideo pausieren" title="Kursvideo pausieren">Ⅱ</button>
+  </figure>
 </div>
-<p>Mach 2027 zu dem Jahr, in dem du deinen ersten Handstand lernst. ✨</p>
-<p>👉 Sichere dir jetzt deinen Trainingsplatz:</p>
-<div class="actions"><a class="btn" data-course-booking href="https://www.eversports.de/org/activity/a47509c9-fa03-4e8b-80e6-4c64cd1b9712" target="_blank" rel="noopener noreferrer">Jetzt bei Pure Yoga buchen ↗</a>
-<a class="btn outline" href="#coaching">Personal Coaching anfragen ↗</a></div>
-<p>Ich freue mich auf dich. 😊<br/>Lilia</p>
-<p><strong>Verstehe die Bewegung. Spüre deine Kraft. Beherrsche deinen Körper.</strong></p>
-<p>Meine <a class="textlink" href="#methode">Trainingsmethode</a> und <a class="textlink" href="#stimmen">Teilnehmerstimmen</a> entdecken.</p>
+<section class="drop-in-booking" aria-labelledby="drop-in-title">
+  <div class="drop-in-heading"><div><h3 id="drop-in-title">Einzeltermine (Drop-in)</h3><p>Drop-in · Wähle deinen Einzeltermin. Du kannst jederzeit einsteigen.</p></div><div class="drop-in-price"><strong>35 €</strong><span>pro Einheit</span></div></div>
+  <div class="drop-in-grid"><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/4f9bd5f2-8be8-4c7b-851b-9dafd49a174b" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 18.01.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-01-18" class="drop-in-date"><strong>18.</strong><span>Jan.</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/9d9540ed-734a-455e-8d87-93ea8b5ec791" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 25.01.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-01-25" class="drop-in-date"><strong>25.</strong><span>Jan.</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/867d5205-e18c-47aa-b36f-5c663fdcba29" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 01.02.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-02-01" class="drop-in-date"><strong>01.</strong><span>Feb.</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/ac0562c5-d679-4674-8169-4eec41d7b4d6" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 15.02.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-02-15" class="drop-in-date"><strong>15.</strong><span>Feb.</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/1055da77-1536-4ef5-a19c-7e68c06352f4" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 22.02.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-02-22" class="drop-in-date"><strong>22.</strong><span>Feb.</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/d8fe8003-3b45-4343-af2f-cb4555fba283" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 01.03.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-03-01" class="drop-in-date"><strong>01.</strong><span>März</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/befc52c3-c144-4cfb-bf8e-51cb71b76c29" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 08.03.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-03-08" class="drop-in-date"><strong>08.</strong><span>März</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a><a class="drop-in-link" data-course-booking href="https://www.eversports.de/org/activity/4f992c34-1bdf-4935-8927-189bed1af4dd" target="_blank" rel="noopener noreferrer" aria-label="Drop-in am 15.03.2027 bei Pure Yoga Dortmund buchen – 35 Euro"><time datetime="2027-03-15" class="drop-in-date"><strong>15.</strong><span>März</span></time><span class="drop-in-info"><strong>Montag</strong><small>19:30–21:00</small><span class="drop-in-action">Buchen ↗</span></span></a></div>
+</section>
+<div class="course-story">
+  <div class="course-story-copy">
+    <h3>Vom Glück zur Kontrolle.</h3>
+    <p>In jeder Einheit lernst du einen technischen Baustein des Handstands. Mit Übungen von leicht bis anspruchsvoll lernst du, deine Muskeln gezielt anzusteuern, deine Balance zu kontrollieren und Bewegungen präziser auszuführen.</p>
+    <h4>Was brauchst du dafür?</h4>
+    <p>Keinerlei Vorkenntnisse. Du musst keinen freien Handstand können. Wir nutzen die Wand als Unterstützung und trainieren in Kleingruppen mit individuell angepassten Übungen.</p>
+    <p>Mein letzter 5-Wochen-Kurs war ein voller Erfolg. Die Fortschritte und Rezensionen meiner Teilnehmer sprechen für sich.</p>
+    <p><strong>Verstehe die Bewegung. Spüre deine Kraft. Beherrsche deinen Körper.</strong></p>
+    <p>Meine <a class="textlink" href="#methode">Trainingsmethode</a> und <a class="textlink" href="#stimmen">Teilnehmerstimmen</a> entdecken.</p>
+    <p>Ich freue mich auf dich. 😊<br/>Lilia</p>
+    <a class="btn outline" href="#coaching">Personal Coaching anfragen ↗</a>
+  </div>
+  <figure class="course-flyer" id="kursflyer"><a data-course-booking href="https://www.eversports.de/org/activity/a47509c9-fa03-4e8b-80e6-4c64cd1b9712" target="_blank" rel="noopener noreferrer"><img src="handstandkurs-2027-flyer.jpg" alt="Handstand lernen: 8-Wochen-Kurs bei Pure Yoga Dortmund, ab 18. Januar 2027" loading="lazy" decoding="async"/></a></figure>
+</div>
 </div>
 <div class="course-list" id="bestaetigte-kurse"></div>
 <template id="kurs-vorlage">
@@ -364,6 +434,54 @@ document.addEventListener('DOMContentLoaded', function () {
   }, { threshold: .25 }).observe(video);
   motion.addEventListener('change', sync);
   document.addEventListener('visibilitychange', sync);
+})();
+</script>
+
+<script>
+(() => {
+  // Preis für Interessenten nach Ende der Frühbucherfrist aktualisieren (Ortszeit Dortmund).
+  const todayInBerlin = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const datePart = type => todayInBerlin.find(part => part.type === type).value;
+  const localDate = datePart('year') + '-' + datePart('month') + '-' + datePart('day');
+  if (localDate >= '2027-01-01') {
+    document.getElementById('course-price-label').textContent = 'Komplettkurs';
+    document.getElementById('course-price-value').textContent = '215 €';
+    document.getElementById('course-price-note').textContent = '8 Einheiten à 90 Minuten';
+  }
+  const video = document.getElementById('course-video');
+  const toggle = document.getElementById('course-video-toggle');
+  const section = document.getElementById('kurse');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let userPaused = motion.matches;
+  function label() {
+    const paused = video.paused;
+    toggle.textContent = paused ? '▶' : 'Ⅱ';
+    toggle.setAttribute('aria-label', paused ? 'Kursvideo abspielen' : 'Kursvideo pausieren');
+    toggle.title = paused ? 'Kursvideo abspielen' : 'Kursvideo pausieren';
+  }
+  function sync() {
+    video.muted = true;
+    video.defaultMuted = true;
+    video.loop = true;
+    video.autoplay = !userPaused && !section.hidden && !document.hidden;
+    if (section.hidden || document.hidden || userPaused) {
+      video.pause();
+      label();
+      return;
+    }
+    if (!video.hasAttribute('src')) video.src = video.dataset.src;
+    video.play().catch(label);
+  }
+  toggle.addEventListener('click', () => {userPaused = !video.paused; sync();});
+  video.addEventListener('play', label);
+  video.addEventListener('pause', label);
+  video.addEventListener('error', label);
+  video.addEventListener('volumechange', () => {if (!video.muted) video.muted = true;});
+  window.addEventListener('hashchange', sync);
+  document.addEventListener('visibilitychange', sync);
+  motion.addEventListener('change', () => {userPaused = motion.matches; sync();});
+  label();
+  sync();
 })();
 </script>
 </body></html>
